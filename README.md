@@ -8,7 +8,7 @@
 
 <br/>
 
-![Location](https://img.shields.io/badge/Location-Amman%2C%20Jordan-1f6feb?style=flat-square&logo=googlemaps&logoColor=white&labelColor=0d1117)
+![Location](https://img.shields.io/badge/Location-Irbid%2C%20Jordan-1f6feb?style=flat-square&logo=googlemaps&logoColor=white&labelColor=0d1117)
 ![University](https://img.shields.io/badge/Jadara%20University-Computer%20Science-1f6feb?style=flat-square&logo=academia&logoColor=white&labelColor=0d1117)
 ![Status](https://img.shields.io/badge/Status-Open%20to%20Learning%20%26%20Collaboration-388bfd?style=flat-square&labelColor=0d1117)
 
