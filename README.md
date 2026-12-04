@@ -23,7 +23,7 @@ I'm a **Computer Science student at Jadara University** in Amman, Jordan, with a
 | | |
 |---|---|
 | 🎓 **Education** | B.Sc. Computer Science — Jadara University |
-| 🌍 **Location** | Amman, Jordan |
+| 🌍 **Location** | Irbid, Jordan |
 | 🔭 **Currently learning** | Web Development & Software Engineering |
 | 🎯 **Focus** | Problem solving, clean code, object-oriented design |
 | 🤝 **Open to** | Collaboration, internships, and learning opportunities |
@@ -77,7 +77,6 @@ I'm a **Computer Science student at Jadara University** in Amman, Jordan, with a
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alaa-herzallah-4307a9342/)
 [![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alaa-herz05)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@alawi_05)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/alaaherzallah05)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/علاء-حرزالله)
 
